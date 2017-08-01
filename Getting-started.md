@@ -1,10 +1,10 @@
 # Getting Started
 
-##Overview
+# #Overview
 
 This Guide describes how to install OrangeHRM. It is intended for experienced administrators and novices alike. After installation, you can configure users and do other administrative tasks. To install OrangeHRM, ensure that you have the appropriate Pre-requisites: See Pre-requisites
 
-##Pre-requisites
+# #Pre-requisites
 
 The pre-requisites are;
 
@@ -15,10 +15,10 @@ The pre-requisites are;
 If you already have Apache HTTP web server (and PHP5 loaded as an Apache Module) and MySQL running, then you have everything you need. (Note: OrangeHRM requires PHP5)
 
 In case you don't have the requisites setup, you have two options.
+Use OrangeHRM Appliance for Windows. Just install and use.
+Use an AMP stack which has Apache, MySQL and PHP pre-configured to work together. See AMP stack for Windows if you are using Windows or else if you are using Linux, AMP stack for Linux.
 
-    Use OrangeHRM Appliance for Windows. Just install and use.
-    Use an AMP stack which has Apache, MySQL and PHP pre-configured to work together. See AMP stack for Windows if you are using Windows or else if you are using Linux, AMP stack for Linux.
-    If you want you could configure Apache, MySQL and PHP on you own manually. You can refer the OrangeHRM FAQ on how to install/configure them.
+If you want you could configure Apache, MySQL and PHP on you own manually. You can refer the OrangeHRM FAQ on how to install/configure them.
 
 AMP stack for Windows
 
@@ -30,12 +30,12 @@ Notice: make sure you download the Installer from the Basic Package and not the 
 
 After downloading, start installing XAMPP for Windows.
 
-    You can choose the default installation location and click Next
-    When asked to "Install XAMPP Servers (Apache, MySQL, .....) as service?", select Yes
-    When asked "Install Apache 2 as service?", select Yes
-    When asked "Install MySQL as service?", select Yes
-    You may skip the other services by selecting no since they are not required for OrangeHRM
-    Select Yes to start the XAMPP control panel too.
+You can choose the default installation location and click Next
+When asked to "Install XAMPP Servers (Apache, MySQL, .....) as service?", select Yes
+When asked "Install Apache 2 as service?", select Yes
+When asked "Install MySQL as service?", select Yes
+You may skip the other services by selecting no since they are not required for OrangeHRM
+Select Yes to start the XAMPP control panel too.
 
 Notice:
 
@@ -55,9 +55,10 @@ Notes
 
 You will have to change the ownership of OrangeHRM files to nobody.nobody
 Type the following in the shell. <orangehrm> is the path where the OrangeHRM files are located.
-Ex. /opt/xampp/htdocs/orangehrm-[version_no]/
 
-$ chown -R nobody.nobody <orangehrm>
+    Ex. /opt/xampp/htdocs/orangehrm-[version_no]/
+
+    $ chown -R nobody.nobody <orangehrm>
 
 Please remember the location you installed XAMPP. It will be required later.
 Installation
