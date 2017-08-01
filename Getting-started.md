@@ -1,10 +1,9 @@
-# Getting Started
 
-# #Overview
+## Overview
 
 This Guide describes how to install OrangeHRM. It is intended for experienced administrators and novices alike. After installation, you can configure users and do other administrative tasks. To install OrangeHRM, ensure that you have the appropriate Pre-requisites: See Pre-requisites
 
-# #Pre-requisites
+## Pre-requisites
 
 The pre-requisites are;
 
@@ -69,13 +68,13 @@ Notes
 
 If you used XAMPP for Windows, document root is
 
-<XAMPP Installed Location>\htdocs\
+    <XAMPP Installed Location>\htdocs\
 
-ex. C:\Program Files\xampp\htdocs
+    ex. C:\Program Files\xampp\htdocs
 
 If you used XAMPP Linux AMP stack, document root is
 
-<XAMPP Installed Location>/htdocs/
+    <XAMPP Installed Location>/htdocs/
 
 Extracting
 
